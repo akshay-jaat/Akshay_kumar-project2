@@ -1,0 +1,154 @@
+.booking-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  margin-top: -40px;
+  z-index: 100;
+}
+
+.booking-box {
+  width: 92%;
+  background: #fff;
+  border-radius: 15px;
+  padding: 22px 25px;
+  display: grid;
+  grid-template-columns: 1.8fr 1.5fr 1.2fr 1.2fr 1.2fr 1.4fr 1.4fr 1.3fr;
+  gap: 16px;
+  align-items: end;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+
+
+.booking-field,
+.booking-counter {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-field label,
+.booking-counter label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 24px;
+  margin-bottom: 8px;
+  color: #3C1A47;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.label-icon {
+  color: #3C1A47;
+  font-size: 14px;
+}
+
+
+
+.booking-field input {
+  width: 100%;
+  height: 46px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0 14px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  background: #fff;
+}
+
+.booking-field input:focus {
+  border-color: #B6FF00;
+  box-shadow: 0 0 0 3px rgba(182, 255, 0, 0.25);
+}
+
+
+
+.counter {
+  height: 46px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8px;
+  background: #fff;
+}
+
+.counter button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: #3C1A47;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.counter button:hover {
+  background: #B6FF00;
+  color: #3C1A47;
+}
+
+.counter span {
+  font-size: 17px;
+  font-weight: 700;
+  color: #3C1A47;
+}
+
+
+
+.search-btn {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 8px;
+  background: #B6FF00;
+  color: #3C1A47;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background: #9fe600;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(182, 255, 0, 0.35);
+}
+
+
+
+@media (max-width: 1200px) {
+  .booking-box {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .booking-container {
+    margin-top: -30px;
+  }
+
+  .booking-box {
+    width: 95%;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .booking-box {
+    grid-template-columns: 1fr;
+  }
+
+  .search-btn {
+    width: 100%;
+  }
+}
